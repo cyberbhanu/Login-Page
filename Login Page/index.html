@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <!-- Country code + phone number input -->
+
+    <div class="field-group">
+      <label for="countryCode">Country Code</label>
+      <select id="countryCode">
+        <option value="+1">🇺🇸 +1 (USA)</option>
+        <option value="+44">🇬🇧 +44 (UK)</option>
+        <option value="+91" selected>🇮🇳 +91 (India)</option>
+        <option value="+61">🇦🇺 +61 (Australia)</option>
+        <option value="+81">🇯🇵 +81 (Japan)</option>
+        <option value="+49">🇩🇪 +49 (Germany)</option>
+      </select>
+    </div>
+
+
+
+    <form id="loginForm">
+      <div class="field-group">
+        <label for="loginType">Email or Phone</label>
+        <input type="text" id="emailOrPhone" placeholder="Enter Email or Phone" required />
+        <div id="userError" class="error"></div>
+      </div>
+
+
+
+      <div class="field-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter Password" required />
+        <div id="passwordError" class="error"></div>
+      </div>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
